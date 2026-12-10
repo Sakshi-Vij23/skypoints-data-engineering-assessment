@@ -1,0 +1,1 @@
+"""SkyPoints assessment pipeline."""
